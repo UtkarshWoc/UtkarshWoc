@@ -34,15 +34,15 @@ Building scalable applications, solving DSA problems, and exploring backend engi
 
 ### 📊 GitHub Stats
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=UtkarshWoc&show_icons=true&theme=github_dark&hide_border=true"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=UtkarshWoc&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UtkarshWoc&layout=compact&theme=github_dark&hide_border=true"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=UtkarshWoc&layout=compact&theme=github_dark&hide_border=true"/>
 
 </div>
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=UtkarshWoc&theme=github-dark-blue&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=UtkarshWoc&theme=github-dark-blue&hide_border=true&starting_year=2024&timezone=Asia%2FKolkata"/>
 
 </div>
 
@@ -82,14 +82,14 @@ Building scalable applications, solving DSA problems, and exploring backend engi
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"
+    srcset="https://raw.githubusercontent.com/UtkarshWoc/UtkarshWoc/output/github-contribution-grid-snake-dark.svg"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"
+    srcset="https://raw.githubusercontent.com/UtkarshWoc/UtkarshWoc/output/github-contribution-grid-snake.svg"
   />
   <img
     alt="GitHub contribution snake"
-    src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"
+    src="https://raw.githubusercontent.com/UtkarshWoc/UtkarshWoc/output/github-contribution-grid-snake.svg"
   />
 </picture>
