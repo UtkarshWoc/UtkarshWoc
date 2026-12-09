@@ -1,21 +1,12 @@
-<div align="center">
+<h1 align="center">Hey 👋, I'm Utkarsh</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=Utkarsh%20Shukla&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%E2%80%A2%20Backend%20%E2%80%A2%20Agentic%20AI&descAlignY=60&descSize=18" width="100%" alt="Header banner" />
+<h3 align="center">
+Software Developer • B.Tech CSE
+</h3>
 
-<a href="https://utkarshxdev.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+scalable+backends+%26+full-stack+apps;Exploring+Agentic+AI%2C+MCP+%26+multi-agent+systems;Solving+DSA+%26+competitive+programming+problems" alt="Typing animation" />
-</a>
-
-<br/><br/>
-
-<a href="https://utkarshxdev.vercel.app" title="Portfolio"><img src="https://cdn.simpleicons.org/vercel/000000/FFFFFF" height="30" alt="Portfolio" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/utkarshshukla24/" title="LinkedIn"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/LinkedIn.svg" height="30" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://x.com/UtkarshWoc" title="X"><img src="https://cdn.simpleicons.org/x/000000/FFFFFF" height="30" alt="X" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="mailto:utkarshdotdev@gmail.com" title="Email"><img src="https://cdn.simpleicons.org/gmail/EA4335" height="30" alt="Gmail" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://leetcode.com/u/utkarshs08/" title="LeetCode"><img src="https://cdn.simpleicons.org/leetcode/FFA116" height="30" alt="LeetCode" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://codeforces.com/profile/utkarshwoc" title="Codeforces"><img src="https://cdn.simpleicons.org/codeforces/1F8ACB" height="30" alt="Codeforces" /></a>
-
-</div>
+<p align="center">
+Building scalable applications, solving DSA problems, and exploring backend engineering.
+</p>
 
 ---
 
@@ -88,7 +79,6 @@ $ whoami --verbose
 > won ........... AM Hacks 2.0 @ IGDTUW (1st Place)
 > shipped ....... ScaleWithTech Intern — LCP 4.2s → 2.1s (−50%), Lighthouse 62 → 89, JS bundle −35%
 > led ........... Technical Head @ Alan Turing Club — mentored 50+ devs & built Culling Games CP
-> off-clock ..... Writing poetry & reflections → utkarshxdev.vercel.app/dump
 ```
 
 - 🧠 **[StudyTantra](https://github.com/UtkarshWoc/StudyTantra)** — Turns raw PDFs into OCR-indexed semantic search, page-cited AI chat, quizzes & spaced repetition
@@ -102,12 +92,10 @@ $ whoami --verbose
 
 - 🤖 **Agentic AI & Tooling** — Multi-agent orchestration, MCP servers, structured outputs, grounded RAG & LLM evals
 - ⚙️ **High-Throughput Backends** — Distributed queues, real-time WebSockets/WebRTC, caching & sub-second Core Web Vitals
-- 🏁 **Competitive Programming** — Grinding graph theory, DP & contests on [Codeforces](https://codeforces.com/profile/utkarshwoc) and [LeetCode](https://leetcode.com/u/utkarshs08/)
+- 🏁 **Competitive Programming** — Grinding graph theory, DP & contests on Codeforces and LeetCode
 - 🚢 **Shipping in Public** — Turning ambitious half-baked ideas into fast, reliable products people actually use daily
 
 ---
-
-<div align="center">
 
 <picture>
   <source
@@ -123,7 +111,3 @@ $ whoami --verbose
     src="https://raw.githubusercontent.com/UtkarshWoc/UtkarshWoc/output/github-contribution-grid-snake.svg"
   />
 </picture>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=110&section=footer" width="100%" alt="Footer banner" />
-
-</div>
