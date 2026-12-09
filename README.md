@@ -79,20 +79,31 @@
 
 ## 🚀 About Me
 
-- 🎓 B.Tech Computer Science student
-- 💻 Passionate about Backend Engineering, Distributed Systems & Full-Stack Development
-- 🤖 Building AI-native workflows, RAG pipelines, and multi-agent systems
-- 🧩 Enjoy solving Data Structures & Algorithms and Competitive Programming problems
-- 🐳 Exploring Cloud Infrastructure, Docker, Kubernetes & System Design
+I'm **Utkarsh Shukla** (`utkarshxdev`) — a **Full-Stack AI Engineer** and B.Tech CSE '28 student at Bennett University building products where solid systems engineering meets sharp UX. Give me a tight deadline and a problem with no obvious starting point, and I'm in my element.
+
+```console
+$ whoami --verbose
+> role .......... Full-Stack AI Engineer · B.Tech CSE '28
+> competed ...... ICPC Asia West Kanpur '26 Regionalist
+> won ........... AM Hacks 2.0 @ IGDTUW (1st Place)
+> shipped ....... ScaleWithTech Intern — LCP 4.2s → 2.1s (−50%), Lighthouse 62 → 89, JS bundle −35%
+> led ........... Technical Head @ Alan Turing Club — mentored 50+ devs & built Culling Games CP
+> off-clock ..... Writing poetry & reflections → utkarshxdev.vercel.app/dump
+```
+
+- 🧠 **[StudyTantra](https://github.com/UtkarshWoc/StudyTantra)** — Turns raw PDFs into OCR-indexed semantic search, page-cited AI chat, quizzes & spaced repetition
+- 🎨 **[SyncBoard](https://github.com/UtkarshWoc/SyncBoard)** — Real-time STEM tutoring whiteboard with an infinite canvas, WebRTC calls, Redis & Socket.IO
+- ⚡ **[FlowBreak](https://github.com/UtkarshWoc/FlowBreak)** — Focus telemetry Chrome extension + Node/Postgres backend + FastAPI reasoning agent
+- 🤖 **[ai-job-search](https://github.com/UtkarshWoc/ai-job-search)** — Local-first agentic workflow for evaluating roles, tailoring CVs & prepping interviews
 
 ---
 
 ## 📌 Current Focus
 
-- 🤖 Autonomous agents, tool calling, MCP servers & evals
-- 🚀 Shipping production-grade full-stack & AI apps
-- 📚 Designing scalable backend architectures
-- 🤝 Contributing to Open Source
+- 🤖 **Agentic AI & Tooling** — Multi-agent orchestration, MCP servers, structured outputs, grounded RAG & LLM evals
+- ⚙️ **High-Throughput Backends** — Distributed queues, real-time WebSockets/WebRTC, caching & sub-second Core Web Vitals
+- 🏁 **Competitive Programming** — Grinding graph theory, DP & contests on [Codeforces](https://codeforces.com/profile/utkarshwoc) and [LeetCode](https://leetcode.com/u/utkarshs08/)
+- 🚢 **Shipping in Public** — Turning ambitious half-baked ideas into fast, reliable products people actually use daily
 
 ---
 
