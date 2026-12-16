@@ -1,7 +1,7 @@
-<h1 align="center">Hey 👋, I'm Utkarsh</h1>
+<h1 align="center">Hey 👋, It's Utkarsh</h1>
 
 <h3 align="center">
-Software Developer • B.Tech CSE
+backend . agentic ai . building products that actually scale
 </h3>
 
 <p align="center">
