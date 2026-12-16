@@ -1,7 +1,7 @@
 <h1 align="center">Hey 👋, It's Utkarsh</h1>
 
 <h3 align="center">
-backend . agentic ai . building products that actually scale
+full stack engineer
 </h3>
 
 <p align="center">
